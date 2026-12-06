@@ -1,0 +1,7 @@
+city,active_outdoor_sensors,meets_min_stations
+sofia,313,True
+stuttgart,277,True
+berlin,209,True
+bishkek,4,False
+almaty,2,False
+tashkent,0,False
