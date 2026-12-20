@@ -1,0 +1,17 @@
+[stuttgart] selected 40, kept 24, dropped 16
+Median nearest-neighbour distance: all 40 = 6.6 km, kept 24 = 7.5 km
+Largest nearest-neighbour distance: all = 8.6 km, kept = 14.4 km
+Median pairwise distance: all = 24.5 km, kept = 25.0 km
+Pairs closer than 6 km: all = 11, kept = 2
+Convex-hull area: all = 2059 km2, kept = 1910 km2
+Dropped stations: median distance to the nearest kept station = 7.0 km
+Saved reports/fig_lisa_dropped.pdf
+Mean hourly Moran's I, 6-NN: raw values 0.0255, minus hourly city mean 0.0255, divided by hourly city mean 0.0255; max |raw - centred| = 3.40e-16
+Global Moran's I of the 24 station means (6-NN): I = -0.109, expected -0.043, permutation p = 0.249
+Humidity: 32.0% of test station-hours have RH > 85% at forecast origin or target hour
+Spatial minus base, hours with RH <= 85%:
+  mae: diff -0.0156 CI [-0.0207, -0.0103] p = 0.0000 improved 92%
+  rmse: diff -0.0235 CI [-0.0319, -0.0148] p = 0.0000 improved 88%
+k=4 forecast: 95,412 of 95,412 test rows matched to the saved predictions
+Overall MAE: persistence 1.6706, xgb_base 1.3474, xgb_spatial 1.3354, xgb_spatial_k4 1.3367
+k=4 minus base (per-station MAE): diff -0.0107 CI [-0.0156, -0.0061] p = 0.0003 improved 75%
